@@ -16,7 +16,7 @@ namespace Cleanie
         {
             Settings = GetSettings<CleanieSettings>();
 
-            new Harmony(Content.PackageIdPlayerFacing).PatchAll();
+            new Harmony(Content.PackageIdPlayerFacing).PatchAll(typeof(Cleanie).Assembly);
         }
 
         public override void WriteSettings()
